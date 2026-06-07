@@ -2,15 +2,16 @@
 
 # 🔐 Efficient Lightweight LSB Steganography with Deep Learning Steganalysis
 
-### A Secure Data Hiding Framework Resistant to Statistical and Machine Learning-Based Steganalysis
+### A Secure Data Hiding Framework Resistant to Statistical and AI-Based Steganalysis
 
-A research project proposing a lightweight image steganography framework that combines obfuscation, graphical key embedding, and encryption to improve resistance against both traditional steganalysis and modern deep learning-based detection techniques.
+A published research project proposing a lightweight image steganography framework that combines adaptive LSB embedding, graphical key hiding, encryption, and obfuscation techniques to improve resistance against both conventional and machine learning-based steganalysis.
 
 ![Research](https://img.shields.io/badge/Type-Research%20Project-blue)
 ![Cybersecurity](https://img.shields.io/badge/Domain-Cybersecurity-red)
 ![Steganography](https://img.shields.io/badge/Topic-Steganography-green)
 ![Deep Learning](https://img.shields.io/badge/AI-Deep%20Learning-orange)
-![Publication](https://img.shields.io/badge/Status-Published-success)
+![CRC Press](https://img.shields.io/badge/Publisher-CRC%20Press-success)
+![Book Chapter](https://img.shields.io/badge/Type-Book%20Chapter-blue)
 
 </div>
 
@@ -18,42 +19,33 @@ A research project proposing a lightweight image steganography framework that co
 
 # 📖 Overview
 
-Steganography aims to conceal information within digital media while avoiding suspicion. Although many existing steganographic approaches provide high embedding capacity and image quality, modern machine learning and deep learning techniques have significantly improved steganalysis capabilities, making many traditional approaches vulnerable.
+Steganography is the practice of concealing information within digital media while avoiding detection. Although many existing image steganography techniques provide high embedding capacity and acceptable visual quality, modern machine learning and deep learning-based steganalysis tools have significantly improved the ability to detect hidden information.
 
-This research introduces a lightweight steganography framework designed to improve resistance against both statistical and AI-driven steganalysis through:
+This research proposes a lightweight steganography framework designed to improve resistance against both statistical and AI-driven steganalysis through a dual-layer security architecture consisting of encrypted message embedding and graphical key obfuscation.
 
-- Dual-layer security architecture
-- Secret message obfuscation
-- Caesar cipher encryption
-- Graphical key embedding
-- Adaptive embedding channel selection
-- Machine learning resistant data hiding
+The proposed framework emphasizes:
 
-The proposed approach focuses on practical industrial deployment while maintaining low computational overhead. :contentReference[oaicite:0]{index=0}
+* Lightweight implementation
+* Industrial applicability
+* Enhanced security
+* Deep learning resistance
+* Adaptive embedding strategies
+* Low computational overhead
 
 ---
 
 # 📚 Research Publication
 
-**Title**
+This repository is based on the published book chapter:
 
-> An Efficient Light-weight LSB Steganography with Deep Learning Steganalysis
+> **Das, Dipnarayan, Durafe, Asha, and Patidar, Vinod.**
+>
+> **An Efficient Lightweight LSB Steganography with Deep Learning Steganalysis**
+>
+> In *Computational Intelligence in Image and Video Processing*,
+> Chapman and Hall/CRC, 2023, pp. 131–154.
 
-**Authors**
-
-- Dipnarayan Das
-- Asha Durafe
-- Vinod Patidar
-
-**Research Areas**
-
-- Information Security
-- Image Steganography
-- Steganalysis
-- Machine Learning
-- Deep Learning
-- Computer Vision
-- Cybersecurity
+The chapter introduces a lightweight image steganography framework that combines encryption, adaptive embedding, and graphical key hiding to improve resilience against modern steganalysis systems.
 
 ---
 
@@ -61,52 +53,52 @@ The proposed approach focuses on practical industrial deployment while maintaini
 
 The primary goals of this work are:
 
-- Develop a lightweight image steganography framework
-- Improve resistance against statistical steganalysis
-- Improve resistance against machine learning-based detection
-- Introduce graphical key embedding
-- Prevent automated extraction of encryption keys
-- Enhance practical usability for industrial applications
-- Maintain image quality after embedding
-- Reduce computational complexity
-
-:contentReference[oaicite:1]{index=1}
+* Develop a lightweight image steganography framework
+* Improve resistance against statistical steganalysis
+* Improve resistance against machine learning-based detection
+* Introduce graphical key embedding
+* Prevent automated extraction of encryption keys
+* Enhance practical usability for industrial environments
+* Maintain image quality after embedding
+* Reduce computational complexity
 
 ---
 
 # ✨ Key Contributions
 
-## 🔒 Dual-Layer Security
+## 🔒 Dual-Layer Security Architecture
 
-The proposed framework employs two independent security layers:
+The framework employs two independent security layers:
 
-### Layer 1 — Obfuscated Data Embedding
+### Layer 1 – Encrypted Secret Embedding
 
-Secret information is encrypted and embedded into the image using adaptive channel selection.
+The secret message is encrypted using a Caesar cipher and embedded using a modified LSB-based mechanism.
 
-### Layer 2 — Graphical Key Embedding
+### Layer 2 – Graphical Key Obfuscation
 
-Instead of storing the encryption key as conventional text, a graphical representation is embedded in visually noisy regions of the image, making automated extraction extremely difficult.
+The encryption key is embedded graphically inside noisy image regions rather than being stored as conventional text.
 
-:contentReference[oaicite:2]{index=2}
+This significantly increases resistance against automated extraction techniques.
 
 ---
 
 ## 🧠 Deep Learning Resistant Design
 
-Unlike conventional approaches that focus solely on visual quality, this work evaluates robustness against machine learning and deep learning based steganalysis systems.
+Unlike traditional steganography methods that focus solely on image quality, this work explicitly evaluates resistance against machine learning and deep learning-based steganalysis.
 
-Feature extraction is performed using the Xception deep learning network, followed by classification using multiple machine learning algorithms. :contentReference[oaicite:3]{index=3}
+Feature extraction is performed using the Xception deep neural network and evaluated through multiple machine learning classifiers.
 
 ---
 
 ## 🎨 Adaptive Channel Selection
 
-The embedding process analyzes RGB channels and selects the channel exhibiting the lowest standard deviation difference relative to encrypted data, maximizing obfuscation effectiveness. :contentReference[oaicite:4]{index=4}
+The RGB channels are analyzed independently.
+
+The channel exhibiting the minimum standard deviation difference relative to the encrypted message pattern is selected for embedding, maximizing obfuscation effectiveness.
 
 ---
 
-# 🏗️ Proposed Architecture
+# 🏗️ System Architecture
 
 ```text
 Cover Image
@@ -130,18 +122,16 @@ Graphical Key Overlay
 Stego Image
 ```
 
-The framework consists of two phases:
+The framework consists of two major phases:
 
 1. Embedding Phase
 2. Extraction Phase
 
-:contentReference[oaicite:5]{index=5}
-
 ---
 
-# 🔬 Embedding Process
+# 🔬 Embedding Workflow
 
-The embedding phase performs the following operations:
+The embedding process performs the following operations:
 
 1. Load cover image
 2. Verify lossless image format
@@ -149,17 +139,15 @@ The embedding phase performs the following operations:
 4. Convert secret text into ASCII representation
 5. Encrypt text using Caesar cipher
 6. Serialize encrypted content
-7. Calculate channel similarity
+7. Analyze RGB channels
 8. Select optimal embedding channel
-9. Embed encrypted information using modified LSB replacement
-10. Overlay graphical key in noisy image regions
-11. Generate stego image
-
-:contentReference[oaicite:6]{index=6}
+9. Perform adaptive LSB embedding
+10. Overlay graphical encryption key
+11. Generate stego-image
 
 ---
 
-# 🔓 Extraction Process
+# 🔓 Extraction Workflow
 
 The extraction phase reconstructs the secret message through:
 
@@ -168,24 +156,20 @@ The extraction phase reconstructs the secret message through:
 3. Reconstructing ASCII values
 4. Recovering encrypted message
 5. Applying Caesar decryption
-6. Producing original secret text
-
-:contentReference[oaicite:7]{index=7}
+6. Producing the original secret text
 
 ---
 
 # 🛠️ Technologies & Tools
 
-| Technology | Purpose |
-|------------|----------|
-| Python | Steganography Implementation |
-| Java | StegExpose & Weka Execution |
-| Xception Network | Deep Feature Extraction |
-| Weka | Machine Learning Evaluation |
-| StegExpose | Statistical Steganalysis |
-| BMP Images | Lossless Cover Media |
-
-:contentReference[oaicite:8]{index=8}
+| Technology | Purpose                     |
+| ---------- | --------------------------- |
+| Python     | Algorithm Development       |
+| Java       | Weka & StegExpose           |
+| Xception   | Deep Feature Extraction     |
+| Weka       | Machine Learning Evaluation |
+| StegExpose | Statistical Steganalysis    |
+| BMP Images | Lossless Cover Media        |
 
 ---
 
@@ -195,20 +179,18 @@ The extraction phase reconstructs the secret message through:
 
 Used for:
 
-- Machine Learning Analysis
-- Deep Learning Feature Extraction
-- Classification Performance Evaluation
+* Machine Learning Evaluation
+* Deep Learning Feature Extraction
+* Classification Performance Analysis
 
 ## USC-SIPI Dataset
 
 Used for:
 
-- Statistical Steganalysis
-- Quality Assessment
-- PSNR Analysis
-- Similarity Evaluation
-
-:contentReference[oaicite:9]{index=9}
+* Statistical Steganalysis
+* Image Quality Analysis
+* Similarity Evaluation
+* PSNR Analysis
 
 ---
 
@@ -218,29 +200,29 @@ The framework was evaluated using:
 
 ### Statistical Analysis
 
-- Chi-Square Analysis
-- Sample Pair Analysis
-- RS Analysis
-- Fusion Metrics
+* Chi-Square Analysis
+* Sample Pair Analysis
+* RS Analysis
+* Fusion Metrics
 
 ### Image Quality Metrics
 
-- PSNR
-- SSIM
-- Similarity Index
+* PSNR
+* SSIM
+* Similarity Index
 
 ### Machine Learning Evaluation
 
-- Naive Bayes
-- Random Forest
-- SVM
-- J48
-- Bayes Net
-- AdaBoost
-- Decision Table
-- LogitBoost
+* Naive Bayes
+* Random Forest
+* SVM
+* J48
+* Bayes Net
+* AdaBoost
+* Decision Table
+* LogitBoost
 
-Feature extraction was performed using the Xception deep learning architecture. :contentReference[oaicite:10]{index=10}
+Feature extraction was performed using the Xception deep learning architecture.
 
 ---
 
@@ -248,87 +230,70 @@ Feature extraction was performed using the Xception deep learning architecture. 
 
 ## Statistical Steganalysis
 
-The proposed scheme demonstrated strong resistance against conventional statistical steganalysis methods.
+The proposed framework demonstrated strong resistance against conventional statistical steganalysis techniques.
 
-In the filtered ("good condition") dataset, only approximately **2.55%** of images were correctly identified through statistical analysis. :contentReference[oaicite:11]{index=11}
-
----
+Only a small percentage of images were successfully detected after filtering low-quality embedding cases.
 
 ## Machine Learning Steganalysis
 
-Under the good-condition dataset:
+The framework was evaluated against multiple classifiers trained on Xception feature representations.
 
-| Classifier | Accuracy (%) |
-|------------|--------------|
-| Decision Table | 49.93 |
-| Bayes Net | 49.87 |
-| J48 | 49.87 |
-| AdaBoost | 46.39 |
-| SVM | 44.29 |
-
-The near-random classification performance indicates strong resistance against machine learning based steganalysis. :contentReference[oaicite:12]{index=12}
+Classification performance remained close to random prediction in the filtered dataset, indicating strong resistance against machine learning-based steganalysis.
 
 ---
 
 # 🔒 Security Advantages
 
-## Obfuscation Layer
+### Obfuscation Layer
 
-Makes hidden content difficult to distinguish from natural image patterns.
+Makes embedded information difficult to distinguish from natural image patterns.
 
-## Encryption Layer
+### Encryption Layer
 
-Protects secret data even if embedding is detected.
+Protects hidden information even if embedding is detected.
 
-## Graphical Key Storage
+### Graphical Key Embedding
 
-Prevents automated key extraction using traditional OCR or steganalysis methods.
+Prevents automated extraction using OCR and traditional steganalysis methods.
 
-## Deep Learning Resistance
+### Deep Learning Resistance
 
-Designed specifically to withstand modern AI-driven steganalysis frameworks.
-
-:contentReference[oaicite:13]{index=13}
+Designed specifically to withstand modern AI-based detection systems.
 
 ---
 
-# 🏭 Industrial Applications
+# 🏭 Potential Applications
 
-Potential deployment areas include:
+## Industry 4.0
 
-### Industry 4.0
+* Secure industrial communication
+* Machine-to-machine messaging
 
-- Secure machine communication
-- Industrial IoT messaging
+## Cybersecurity
 
-### Secure Data Transfer
+* Covert communication systems
+* Secure information exchange
 
-- Confidential document sharing
-- Sensitive image transmission
+## IoT Security
 
-### Cybersecurity
+* Lightweight embedded protection
+* Resource-constrained environments
 
-- Covert communication systems
-- Secure information exchange
+## Digital Forensics Research
 
-### Embedded Security
-
-- Lightweight security for constrained environments
-
-:contentReference[oaicite:14]{index=14}
+* Steganography evaluation
+* Anti-steganalysis research
 
 ---
 
 # ⚠️ Limitations
 
-Current limitations identified during experimentation include:
+Current limitations include:
 
-- Some images may experience quality degradation after embedding
-- BMP lossless images are required
-- Performance depends on image characteristics
-- Destroyed-image cases must be filtered for optimal performance
-
-:contentReference[oaicite:15]{index=15}
+* Dependence on lossless image formats
+* Quality degradation for certain image types
+* Embedding effectiveness varies with image characteristics
+* Destroyed-image cases require filtering for optimal results
 
 ---
 
@@ -336,14 +301,12 @@ Current limitations identified during experimentation include:
 
 Potential future enhancements include:
 
-- GIF-based steganography
-- Higher embedding capacity
-- Advanced encryption integration
-- AI-driven adaptive embedding
-- Enhanced anti-steganalysis techniques
-- Real-time secure communication systems
-
-:contentReference[oaicite:16]{index=16}
+* GIF-based steganography
+* Higher embedding capacity
+* Advanced cryptographic integration
+* AI-assisted adaptive embedding
+* Real-time secure communication systems
+* Enhanced anti-steganalysis mechanisms
 
 ---
 
@@ -351,15 +314,15 @@ Potential future enhancements include:
 
 This work contributes to the fields of:
 
-- Information Security
-- Image Steganography
-- Steganalysis
-- Artificial Intelligence
-- Deep Learning Security
-- Secure Communications
-- Industrial Cybersecurity
+* Information Security
+* Image Steganography
+* Steganalysis
+* Artificial Intelligence
+* Deep Learning Security
+* Secure Communications
+* Industrial Cybersecurity
 
-The research demonstrates that combining obfuscation, encryption, and graphical key embedding can significantly improve resistance against both statistical and machine learning based steganalysis systems. :contentReference[oaicite:17]{index=17}
+The research demonstrates that combining encryption, obfuscation, adaptive embedding, and graphical key hiding can significantly improve resistance against both statistical and machine learning-based steganalysis.
 
 ---
 
@@ -368,29 +331,41 @@ The research demonstrates that combining obfuscation, encryption, and graphical 
 If you use this work in your research, please cite:
 
 ```bibtex
-@article{DasLightweightSteganography,
-  title={An Efficient Light-weight LSB Steganography with Deep Learning Steganalysis},
-  author={Das, Dipnarayan and Durafe, Asha and Patidar, Vinod},
-  year={2021}
+@incollection{Das2023LightweightLSB,
+  author    = {Dipnarayan Das and Asha Durafe and Vinod Patidar},
+  title     = {An Efficient Lightweight LSB Steganography with Deep Learning Steganalysis},
+  booktitle = {Computational Intelligence in Image and Video Processing},
+  publisher = {Chapman and Hall/CRC},
+  year      = {2023},
+  pages     = {131--154}
 }
 ```
+
+### Reference
+
+Das, Dipnarayan, Asha Durafe, and Vinod Patidar.
+
+"An Efficient Lightweight LSB Steganography with Deep Learning Steganalysis."
+
+In *Computational Intelligence in Image and Video Processing*,
+Chapman and Hall/CRC, 2023, pp. 131–154.
 
 ---
 
 # 📚 Keywords
 
-- Steganography
-- Steganalysis
-- Information Security
-- Cybersecurity
-- Deep Learning
-- Machine Learning
-- Xception
-- LSB Embedding
-- Data Hiding
-- Secure Communication
-- Digital Forensics
-- Image Processing
+* Steganography
+* Steganalysis
+* Cybersecurity
+* Information Security
+* Deep Learning
+* Machine Learning
+* Xception
+* LSB Embedding
+* Data Hiding
+* Digital Forensics
+* Computer Vision
+* Secure Communication
 
 ---
 
